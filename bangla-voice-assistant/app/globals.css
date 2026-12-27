@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+.bar{width:6px;height:10px;border-radius:9px;background:#5eead4}
+.live .bar{animation:wave .8s ease-in-out infinite alternate}
+@keyframes wave{to{height:44px}}
+@media (prefers-reduced-motion:reduce){.live .bar{animation:none;height:28px}.animate-ping,.animate-spin{animation:none}}
